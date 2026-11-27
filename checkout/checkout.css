@@ -1,0 +1,68 @@
+.checkout-main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 24px;
+}
+
+.checkout-card {
+  width: min(100%, 520px);
+  border: 1px solid #252b2e;
+  border-radius: 18px;
+  padding: clamp(24px, 5vw, 44px);
+  background: #0c1012;
+}
+
+.checkout-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #effff9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.checkout-card h1 {
+  margin: 20px 0 12px;
+  font-size: clamp(30px, 5vw, 42px);
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+
+.checkout-card p {
+  color: #e2e8e6;
+  line-height: 1.6;
+}
+
+.checkout-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  color: #aebcbb;
+  font-size: 14px;
+}
+
+.checkout-links a { color: inherit; text-underline-offset: 3px; }
+
+.checkout-spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  vertical-align: -.15em;
+  border: 2px solid #263b34;
+  border-top-color: #48d1a4;
+  border-radius: 50%;
+}
+
+.checkout-spinner[hidden] { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .checkout-spinner { animation: checkout-spin .85s linear infinite; }
+}
+
+@keyframes checkout-spin { to { transform: rotate(360deg); } }
