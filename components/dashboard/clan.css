@@ -54,12 +54,15 @@ fokasu-clan * { box-sizing: border-box; }
 .clan-chat-heading img { width: 3cqw; height: 3.5cqw; object-fit: contain; }
 .clan-chat-heading h3 { margin: 0; font: 700 1.65cqw/1.4 "Fokasu Plus Jakarta Sans", sans-serif; }
 .clan-chat-messages { min-height: 0; overflow-y: auto; padding: 0 1.8cqw; scrollbar-width: thin; scrollbar-color: #343c46 transparent; }
-.clan-chat-message { padding: 2cqw 0; border-bottom: .07746cqw solid #3a414a; }
-.clan-chat-message > div { display: flex; align-items: baseline; gap: .8cqw; }
+.clan-chat-message { --clan-chat-avatar-size: 2.5cqw; --clan-chat-header-gap: .8cqw; padding: 2cqw 0; border-bottom: .07746cqw solid #3a414a; }
+.clan-chat-message > div { display: flex; align-items: baseline; gap: var(--clan-chat-header-gap); }
 .clan-chat-message strong { color: #eac86b; font-size: 1.4cqw; font-weight: 400; }
 .clan-chat-message span, .clan-chat-message time { color: #8c9caf; font-size: 1cqw; }
 .clan-chat-message time { margin-left: auto; white-space: nowrap; }
-.clan-chat-message p { margin: .65cqw 0 0 1.2cqw; color: #e1e7ee; font-size: 1.4cqw; line-height: 1.55; overflow-wrap: anywhere; white-space: pre-wrap; }
+.clan-chat-message p { margin: .65cqw 0 0; color: #e1e7ee; font-size: 1.4cqw; line-height: 1.55; overflow-wrap: anywhere; white-space: pre-wrap; }
+.clan-chat-message:has(> div > .preview-profile-avatar) > p {
+  margin-inline-start: calc(var(--clan-chat-avatar-size) + var(--clan-chat-header-gap));
+}
 .clan-chat-compose { display: grid; grid-template-columns: 1fr auto; gap: .8cqw; margin: 1.6cqw; padding: 1cqw; border: .1cqw solid #3a414a; border-radius: .85cqw; background: #191c21; }
 .clan-chat-compose textarea { grid-column: 1 / -1; width: 100%; resize: none; border: 0; outline: none; background: transparent; color: #e1e7ee; font: inherit; font-size: 1.35cqw; line-height: 1.5; }
 .clan-chat-compose textarea::placeholder { color: #8c9caf; }

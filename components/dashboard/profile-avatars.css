@@ -1,0 +1,39 @@
+.preview-profile-avatar {
+  position: relative;
+  display: inline-block;
+  flex: 0 0 auto;
+  width: var(--profile-avatar-size, 3.2cqw);
+  height: var(--profile-avatar-size, 3.2cqw);
+  vertical-align: middle;
+}
+
+.preview-profile-avatar > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.preview-profile-effect {
+  position: absolute;
+  inset: -12.5%;
+  width: 125%;
+  height: 125%;
+  pointer-events: none;
+}
+
+.dash-social-card .preview-profile-avatar { --profile-avatar-size: 3.33075cqw; }
+.community-demo-post .preview-profile-avatar { --profile-avatar-size: 3cqw; }
+.user-summary-heading .preview-profile-avatar { --profile-avatar-size: 3.8cqw; }
+.clan-chat-message .preview-profile-avatar { --profile-avatar-size: var(--clan-chat-avatar-size); align-self: center; }
+
+.leaderboard-podium-info { position: relative; }
+.leaderboard-podium-info > .preview-profile-avatar {
+  --profile-avatar-size: 3.6cqw;
+  position: absolute;
+  bottom: calc(100% + .4cqw);
+  left: 50%;
+  transform: translateX(-50%);
+}
+.leaderboard-table tbody th { padding-block: .4cqw; }
+.leaderboard-table th > .preview-profile-avatar { margin-inline-end: .9cqw; }
