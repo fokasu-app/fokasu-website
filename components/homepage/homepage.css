@@ -82,6 +82,31 @@ body { --home-section-before: var(--site-section-before, clamp(72px, 11vh, 148px
 .home-feature-link { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; color: #6ef0b9; font-size: .95rem; font-weight: 650; text-decoration: none; }
 .home-feature-link:hover, .home-feature-link:focus-visible { color: #b5ffdf; text-decoration: none; }
 .home-feature-link:focus-visible { outline: 2px solid #6ef0b9; outline-offset: 4px; border-radius: 4px; }
+
+.home-pricing {
+ --pricing-border: #414650;
+ --pricing-paid-border: var(--pricing-border);
+ --pricing-card-fill: #101114;
+ --pricing-card-shadow: 0 12px 36px #0006;
+ --pricing-title: #eef0f3;
+ --pricing-muted: #aeb8c3;
+ --pricing-text: #d4d9df;
+ --pricing-accent: #b9c3cd;
+ --pricing-badge-fill: #252830;
+ --pricing-action-border: var(--pricing-border);
+ --pricing-action: #202329;
+ --pricing-action-text: var(--pricing-title);
+ --pricing-action-hover: #2c3036;
+ width: min(1060px, calc(100% - 48px));
+ margin-inline: auto;
+ padding-top: clamp(28px, 5vh, 64px);
+}
+.home-pricing-heading { margin: 0 auto 28px; text-align: center; }
+.home-pricing-heading h2 { margin: 0 0 8px; font-size: clamp(1.75rem, 3.5vw, 2.65rem); letter-spacing: -.035em; }
+.home-pricing .home-feature-link { color: var(--pricing-text); }
+.home-pricing .home-feature-link:is(:hover, :focus-visible) { color: var(--pricing-title); }
+.home-pricing .home-feature-link:focus-visible { outline-color: var(--pricing-title); }
+
 @media (max-width: 700px) {
  .home-feature-details { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 20px; }
  .stats-section .habits-copy h2 { white-space: normal; }

@@ -30,7 +30,6 @@ class FokasuGlassDashboard extends HTMLElement {
     social.querySelector('h2').textContent = 'Study Together • Deeper Commitment';
     social.querySelector('.dash-study-legend')?.remove();
     social.querySelector('.dash-activity-grid').setAttribute('aria-label', 'Sample yearly study activity. Brighter blue indicates more study time.');
-    this.querySelector('.dash-account > svg').outerHTML = '<span class="glass-avatar">J</span>';
   }
 
   showView(view) {
@@ -40,34 +39,21 @@ class FokasuGlassDashboard extends HTMLElement {
 }
 customElements.define('fokasu-glass-dashboard', FokasuGlassDashboard);
 
-// App avatar artwork with web versions of Orbit, Stardust, and Ripple effects.
-const profileIcons = ['43-little-knight', '14-leaf-spirit', '01-moon-cat', '03-cloud-dreamer', '27-koala', '12-sun-lion', '59-ufo'];
-const profileEffects = ['orbit', 'stardust', 'ripple'];
-function profileAvatar(index) {
-  const label = profileIcons[index].slice(3).replaceAll('-', ' ');
-  return `<span class="pro-avatar pro-effect-${profileEffects[index % 3]}"><img src="/pro-features/avatars/${profileIcons[index]}.svg" alt="${label} profile icon" width="48" height="48" loading="lazy"><span class="pro-avatar-effect" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>`;
-}
 const leaderboard = document.querySelector('.glass-leaderboard');
 leaderboard.querySelector('.dash-layout').classList.add('glass-demo');
 leaderboard.querySelector('.dash-brand small').textContent = '207.8 hrs';
 leaderboard.querySelector('.dash-days').innerHTML = `${icon('hour')}14 Days`;
-const names = ['Iamparca', 'Girish', 'FIGHTMODE', 'chaiBiscuit', 'sarah.k', 'Rishav', 'notagain'];
-leaderboard.querySelectorAll('.leaderboard-podium-name').forEach((el, index) => {
-  const crown = el.querySelector('.leaderboard-crown')?.outerHTML || '';
-  el.innerHTML = `${profileAvatar(index)}<span>${crown}${names[index]}</span>`;
+leaderboard.querySelectorAll('.leaderboard-podium-name').forEach(el => {
+  const label = document.createElement('span');
+  label.append(...el.childNodes);
+  el.append(label);
 });
 leaderboard.querySelector('.leaderboard-table thead th').textContent = 'Icon';
-leaderboard.querySelectorAll('.leaderboard-table tbody tr').forEach((row, index) => {
-  row.querySelector('.leaderboard-rank').innerHTML = profileAvatar(index + 3);
-  row.querySelector('th').textContent = `@${names[index + 3]}`;
-});
-leaderboard.querySelector('.dash-account > svg').outerHTML = profileAvatar(0);
 
 const blocks = document.querySelector('.glass-blocks');
 blocks.querySelector('.dash-layout').classList.add('glass-demo');
 blocks.querySelector('.dash-brand small').textContent = '207.8 hrs';
 blocks.querySelector('.dash-days').innerHTML = `${icon('hour')}14 Days`;
-blocks.querySelector('.dash-account > svg').outerHTML = profileAvatar(0);
 blocks.querySelector('.block-demo-lock-arrow').remove();
 blocks.querySelector('.block-demo-tour').remove();
 blocks.querySelector('.block-demo-intro p').textContent = 'Choose the websites and applications this profile will block when you start a focus block.';
@@ -87,7 +73,6 @@ scheduledBackground.querySelector('.dash-brand small').textContent = '207.8 hrs'
 scheduledBackground.querySelector('.dash-days').innerHTML = `${icon('hour')}14 Days`;
 scheduledBackground.querySelector('.block-demo-lock-arrow').remove();
 scheduledBackground.querySelector('.block-demo-tour').remove();
-scheduledBackground.querySelector('.dash-account > svg').outerHTML = profileAvatar(0);
 document.querySelectorAll('.glass-scheduled-trash').forEach(el => {
   el.innerHTML = blocks.querySelector('.block-demo-trash').innerHTML;
 });
@@ -142,23 +127,30 @@ glassPreview.querySelector('.glass-scroll-toggle').addEventListener('click', eve
 // Mirror the desktop GlassBackdrop's wallpaper alignment instead of sampling
 // live browser backdrops, which can produce seams during repainting.
 const glassWallpaper = new Image();
-const glassPanels = [...document.querySelectorAll('.glass-demo')].map(root => ({
-  root,
-  panels: [...root.querySelectorAll('.dash-welcome,.dash-days,.dash-task,.dash-end,.dash-account,.dash-edge-tab,.dash-social-card,.block-demo-tabs > span,.block-demo-input,.block-demo-items li,.block-demo-wildcard-note,.glass-profile-current,.leaderboard-kind,.leaderboard-period,.leaderboard-table tbody tr')],
-}));
+const glassFrame = glassPreview.closest('.app-window');
+const surfaces = document.querySelectorAll(`
+  .glass-demo :is(
+    .dash-welcome, .dash-days, .dash-task, .dash-end, .dash-account, .dash-edge-tab, .dash-social-card,
+    .block-demo-tabs > span, .block-demo-input, .block-demo-items li, .block-demo-wildcard-note,
+    .glass-profile-current, .leaderboard-kind, .leaderboard-period, .leaderboard-table tbody tr
+  ),
+  .glass-scheduled-input
+`);
+for (const surface of surfaces) surface.classList.add('glass-surface');
+const glassPanels = glassPreview.querySelectorAll('.glass-surface');
 function alignGlassWallpaper() {
   if (!glassWallpaper.naturalWidth) return;
-  for (const {root, panels} of glassPanels) {
-    const canvas = root.getBoundingClientRect();
-    const scale = Math.max(canvas.width / glassWallpaper.naturalWidth, canvas.height / glassWallpaper.naturalHeight);
-    const width = glassWallpaper.naturalWidth * scale;
-    const height = glassWallpaper.naturalHeight * scale;
-    for (const panel of panels) {
-      const bounds = panel.getBoundingClientRect();
-      panel.style.setProperty('--glass-wallpaper-size', `${width}px ${height}px`);
-      panel.style.setProperty('--glass-wallpaper-position', `${canvas.left + (canvas.width - width) / 2 - bounds.left}px ${canvas.top + (canvas.height - height) / 2 - bounds.top}px`);
-      panel.classList.add('glass-wallpaper-panel');
-    }
+  const frame = glassFrame.getBoundingClientRect();
+  const scale = Math.max(glassFrame.clientWidth / glassWallpaper.naturalWidth, glassFrame.clientHeight / glassWallpaper.naturalHeight);
+  const width = glassWallpaper.naturalWidth * scale;
+  const height = glassWallpaper.naturalHeight * scale;
+  const left = frame.left + glassFrame.clientLeft + (glassFrame.clientWidth - width) / 2;
+  const top = frame.top + glassFrame.clientTop + (glassFrame.clientHeight - height) / 2;
+  for (const panel of glassPanels) {
+    const bounds = panel.getBoundingClientRect();
+    panel.style.setProperty('--glass-wallpaper-size', `${width}px ${height}px`);
+    panel.style.setProperty('--glass-wallpaper-position', `${left - bounds.left}px ${top - bounds.top}px`);
+    panel.classList.add('glass-wallpaper-panel');
   }
 }
 let glassTransitionFrame;
@@ -174,7 +166,7 @@ function trackGlassTransition() {
 glassWallpaper.onload = () => {
   alignGlassWallpaper();
   const observer = new ResizeObserver(alignGlassWallpaper);
-  glassPanels.forEach(({root}) => observer.observe(root));
+  observer.observe(glassFrame);
 };
 glassWallpaper.src = '/pro-features/tree-background-blurred.jpg';
 
@@ -199,3 +191,6 @@ window.addEventListener('scroll', () => {
   });
 }, {passive: true});
 pageHeader.addEventListener('focusin', () => pageHeader.classList.remove('is-collapsed'));
+
+// The shared avatar renderer reads the completed Liquid Glass preview markup.
+import('/components/dashboard/profile-avatars.js?v=20261129-pro-avatars-1');

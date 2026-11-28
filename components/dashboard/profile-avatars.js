@@ -38,8 +38,10 @@ const placements = [
   ['.friends-demo-avatar', node => node.nextElementSibling.querySelector('.friends-demo-name').textContent, 'replaceWith'],
   ['.community-demo-avatar', node => node.nextElementSibling.textContent, 'replaceWith'],
   ['.user-summary-avatar', node => node.nextElementSibling.textContent, 'replaceWith'],
-  ['.leaderboard-podium-info', node => node.querySelector('.leaderboard-podium-name').textContent, 'prepend'],
-  ['.leaderboard-table tbody th', node => node.textContent, 'prepend'],
+  ['.glass-leaderboard .leaderboard-podium-name', node => node.textContent, 'prepend'],
+  ['.glass-leaderboard .leaderboard-rank', node => node.nextElementSibling.textContent, 'replaceChildren'],
+  ['.leaderboard-podium-info:not(.glass-leaderboard *)', node => node.querySelector('.leaderboard-podium-name').textContent, 'prepend'],
+  ['.leaderboard-table tbody th:not(.glass-leaderboard *)', node => node.textContent, 'prepend'],
   ['.clan-demo-members tbody th', node => node.firstElementChild.textContent, 'prepend'],
   ['.clan-chat-message > div > strong', node => node.textContent, 'before'],
 ];
