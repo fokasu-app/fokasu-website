@@ -148,6 +148,11 @@ body { background: #080a0b; color: #eef1f3; }
  .ypt-faq summary { font-size: .9rem; }
  .ypt-button, .ypt-secondary-button { font-size: .83rem; }
 }
+@media (max-width: 600px) {
+ .ypt-actions { position: relative; }
+ .ypt-actions > .download-picker { position: static; }
+ .ypt-actions .download-picker-menu { left: 50%; transform: translateX(-50%); }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .ypt-button, .ypt-secondary-button { transition: none; } }
 @media (max-width: 700px) {
  .ypt-main { --section-before: 106px; --section-after: 106px; }

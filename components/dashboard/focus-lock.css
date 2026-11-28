@@ -1,6 +1,6 @@
 fokasu-focus-lock { display: block; position: relative; container-type: inline-size; height: 71.03021cqw; overflow: hidden; background: #090a0b; color: #e6e9ee; font: 1.4cqw/1.5 "Fokasu Noto Sans", sans-serif; }
 fokasu-focus-lock * { box-sizing: border-box; }
-.focus-lock-backdrop { position: absolute; inset: 0; opacity: .3; filter: blur(.22cqw); }
+.focus-lock-backdrop { position: absolute; inset: 0; opacity: .3; }
 .focus-lock-backdrop .block-demo-lock-arrow { display: none; }
 .focus-lock-dialog { position: absolute; top: 19cqw; left: 20.5cqw; width: 59cqw; padding: 2.7cqw; border: .15cqw solid #59616e; border-radius: 1.25cqw; background: #101115; box-shadow: 0 1cqw 4cqw #0006; }
 .focus-lock-dialog > header { display: flex; align-items: center; justify-content: space-between; gap: 1cqw; }

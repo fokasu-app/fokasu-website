@@ -7,5 +7,5 @@ body .study-blocked-preview > img,
 .alternative-guide #top .step-media,
 .alternative-guide #top .block-overview,
 .alternative-guide #top .consent-permission-image .consent-shot {
-  border: 1.5px solid var(--preview-border-color);
+  border: 1px solid var(--preview-border-color);
 }

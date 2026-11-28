@@ -114,7 +114,7 @@ fokasu-glass-dashboard * { box-sizing: border-box; }
 .glass-offline-dashboard .task-status,.glass-offline-dashboard .task-play { color: #a3e5e0; }
 .glass-offline-dashboard .task-play { font-size: 1.5cqw; }
 .glass-offline-dashboard .glass-offline-completed .task-menu { margin-left: auto; }
-.glass-music-dialog { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 70cqw; height: 53cqw; padding: 2.3cqw; border: 1.5px solid var(--preview-border-color,#454d59); border-radius: 1.7cqw; background: #1c344bec; box-shadow: 0 1.5cqw 3cqw #00102155; backdrop-filter: blur(12px); display: flex; flex-direction: column; }
+.glass-music-dialog { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 70cqw; height: 53cqw; padding: 2.3cqw; border: 1.5px solid var(--preview-border-color,#454d59); border-radius: 1.7cqw; background: #1c344bec; box-shadow: 0 1.5cqw 3cqw #00102155; display: flex; flex-direction: column; }
 .glass-music-heading { display: flex; align-items: center; gap: 1.2cqw; }
 .glass-music-heading h3 { margin: 0; font: 700 2.1cqw/1.4 "Fokasu Plus Jakarta Sans",sans-serif; }
 .glass-music-heading p { margin: .4cqw 0 0; font-size: 1.2cqw; }
@@ -146,9 +146,8 @@ fokasu-glass-dashboard * { box-sizing: border-box; }
 .glass-music-volume i::after { content: ''; position: absolute; right: 0; top: 50%; transform: translate(50%,-50%); width: .8cqw; height: .8cqw; border-radius: 50%; background: #b5e7ff; }
 .glass-scheduled-stage { position: relative; container-type: inline-size; height: 71.03021cqw; overflow: hidden; color: #f1f7ff; font: 1.4cqw/1.5 "Fokasu Noto Sans", sans-serif; }
 .glass-scheduled-stage * { box-sizing: border-box; }
-.glass-scheduled-background { filter: blur(.28cqw); }
 .glass-scheduled-shade { position: absolute; inset: 0; background: #06132270; }
-.glass-scheduled-dialog { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 43cqw; height: 50.5cqw; padding: 2.3cqw; border: 1.5px solid var(--preview-border-color,#454d59); border-radius: 1.2cqw; background: #20394dec; box-shadow: 0 1.5cqw 3cqw #00102155; backdrop-filter: blur(12px); display: flex; flex-direction: column; }
+.glass-scheduled-dialog { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); width: 43cqw; height: 50.5cqw; padding: 2.3cqw; border: 1.5px solid var(--preview-border-color,#454d59); border-radius: 1.2cqw; background: #20394dec; box-shadow: 0 1.5cqw 3cqw #00102155; display: flex; flex-direction: column; }
 .glass-scheduled-heading { display: flex; align-items: center; justify-content: space-between; }
 .glass-scheduled-heading h3 { margin: 0; font: 700 2.55cqw/1.4 "Fokasu Plus Jakarta Sans",sans-serif; }
 .glass-scheduled-heading > span { display: grid; place-items: center; width: 3.4cqw; height: 3.4cqw; border-radius: 50%; background: #dceeff20; font-size: 2.2cqw; }

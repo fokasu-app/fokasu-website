@@ -13,24 +13,26 @@
 <meta property="og:image" content="https://fokasu.app/screenshots/app-screenshot.png">
 <meta property="og:image:alt" content="Fokasu desktop study dashboard">
 <link rel="icon" href="/logo/fokasu_logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/index.css?v=20261101-mobile-no-overflow-menu-6">
+<link rel="stylesheet" href="/index.css?v=20261129-download-menu-width-1">
 <link rel="stylesheet" href="/components/dashboard/dashboard.css?v=20261101-reserved-previews-1">
 <link rel="stylesheet" href="/components/dashboard/dashboard-progress.css?v=20261027-3">
 <link rel="stylesheet" href="/components/dashboard/dashboard-social.css?v=20261027-6">
 <link rel="stylesheet" href="/components/dashboard/stats.css?v=20261027-8">
 <link rel="stylesheet" href="/components/dashboard/leaderboard.css?v=20261116-normal-names-5">
 <link rel="stylesheet" href="/components/dashboard/clan.css?v=20261027-4">
+<link rel="stylesheet" href="/components/dashboard/study-room.css?v=20261116-session-text-3">
 <link rel="stylesheet" href="/components/dashboard/blocks.css?v=20261027-2">
-<link rel="stylesheet" href="/components/homepage/homepage.css?v=20261117-shared-spacing-3">
+<link rel="stylesheet" href="/components/homepage/homepage.css?v=20261129-download-menu-width-1">
 <link rel="stylesheet" href="/components/faq/accordion.css?v=20261101-scoped-rows-3">
-<script src="/navigation.js" defer></script>
+<script src="/navigation.js?v=download-frame-1" defer></script>
 <script src="/components/dashboard/stats.js?v=20261027-18" type="module"></script>
 <script src="/components/dashboard/leaderboard.js?v=20261102-1" type="module"></script>
 <script src="/components/dashboard/clan.js?v=20261027-12" type="module"></script>
+<script src="/components/dashboard/study-room.js?v=20261116-session-text-3" type="module"></script>
 <script src="/components/dashboard/blocks.js?v=20261027-9" type="module"></script>
 <link rel="stylesheet" href="/components/alternative-footer/footer.css?v=20261101-navigation-size-4">
 <link rel="stylesheet" href="/components/navigation/header.css?v=20261116-progressive-nav-2">
-<link rel="stylesheet" href="/components/dashboard/preview-frame.css?v=20261116-1">
+<link rel="stylesheet" href="/components/dashboard/preview-frame.css?v=20261128-preview-border-2">
 <link rel="stylesheet" href="/components/navigation/mobile-spacing.css?v=20261116-1">
 <link rel="stylesheet" href="/components/dashboard/friends.css?v=20261116-1">
 <link rel="stylesheet" href="/components/dashboard/habits.css?v=20261116-1">
@@ -114,7 +116,7 @@
                 </a>
                 <a href="https://download.fokasu.app/releases/1.0.4/macos-arm64/Fokasu-1.0.4-macos-arm64.dmg">
                   <span class="platform-mark" aria-hidden="true">⌘</span>
-                  <span>macOS (Apple silicon)</span>
+                  <span>macOS (Apple Silicon)</span>
                   <small>DMG · v1.0.4</small>
                 </a>
                 <a href="https://download.fokasu.app/releases/1.0.4/linux-fedora-x64/fokasu-1.0.4-1.x86_64.rpm">
@@ -179,7 +181,7 @@
                 </a>
                 <a href="https://download.fokasu.app/releases/1.0.4/macos-arm64/Fokasu-1.0.4-macos-arm64.dmg">
                   <span class="platform-mark" aria-hidden="true">⌘</span>
-                  <span>macOS (Apple silicon)</span>
+                  <span>macOS (Apple Silicon)</span>
                   <small>DMG · v1.0.4</small>
                 </a>
                 <a href="https://download.fokasu.app/releases/1.0.4/linux-fedora-x64/fokasu-1.0.4-1.x86_64.rpm">
@@ -360,13 +362,12 @@
             </svg>
             Grow stronger together
           </p>
-          <h2 id="clan-preview-title">Study together in live study rooms.</h2>
+          <h2 id="clan-preview-title">Build your clan. Make progress together.</h2>
           <div class="home-feature-details">
     <article><h3>Make your own study group</h3><p>Choose your clan’s name, description, and category. Welcome everyone with Open admission, review requests with Request to join, or keep it Invite-only.</p></article>
     <article><h3>Follow live clan activity</h3><p>See what your clanmates are currently working on and follow their task progress and status as it updates in real time.</p></article>
-    <article><h3>Create a study room</h3><p>Name your room, choose the number of sessions, and set the length of each study session and break. Start now or schedule it for later. Take synchronized breaks and share what you’ve worked on in clan chat.</p></article>
+    <article><h3>Move up the clan leaderboard</h3><p>Every member’s study hours count toward the clan’s total. Put in time together to climb the rankings.</p></article>
   </div>
-  <a class="home-feature-link" href="/study-with-friends/">Explore studying together <span aria-hidden="true">→</span></a>
         </div>
   <div class="preview-section feature-preview">
   <div class="app-window">
@@ -384,7 +385,41 @@
   </div>
 </section>
 
-
+<section class="habits-section" id="study-rooms" aria-labelledby="study-room-preview-title">
+  <div class="habits-copy">
+    <p class="habits-kicker">Study rooms</p>
+    <h2 id="study-room-preview-title">Study and take breaks on the same timer.</h2>
+    <div class="home-feature-details">
+      <article>
+        <h3>Set up a room</h3>
+        <p>Name the room, choose how many sessions to run, and set the length of each study session and break. Start right away or schedule it for later.</p>
+      </article>
+      <article>
+        <h3>Get your clanmates on the same schedule</h3>
+        <p>Invite friends in your clan to join. Everyone in the room follows the same timer, even when they’re studying from different places.</p>
+      </article>
+      <article>
+        <h3>Take a break together</h3>
+        <p>Share what you got done in clan chat during the break. Website blocking pauses for the break and resumes when the next study session begins.</p>
+      </article>
+    </div>
+    <a class="home-feature-link" href="/study-with-friends/">Explore studying together <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="preview-section feature-preview">
+    <div class="app-window">
+      <div class="window-bar" aria-hidden="true">
+        <span class="window-title"><img src="/logo/fokasu_logo.svg" width="16" height="16" alt="">Fokasu</span>
+        <div class="window-controls">
+          <span><svg viewBox="0 0 12 12"><path d="M1 6.5h10"/></svg></span>
+          <span><svg viewBox="0 0 12 12"><rect x="1.5" y="1.5" width="9" height="9"/></svg></span>
+          <span><svg viewBox="0 0 12 12"><path d="m1.5 1.5 9 9m0-9-9 9"/></svg></span>
+        </div>
+      </div>
+      <fokasu-study-room></fokasu-study-room>
+      <noscript><p class="no-script">Enable JavaScript to explore the study room preview.</p></noscript>
+    </div>
+  </div>
+</section>
 
 <section class="habits-section friends-section" aria-labelledby="friends-preview-title">
   <div class="habits-copy">
@@ -504,7 +539,7 @@
                 </a>
                 <a href="https://download.fokasu.app/releases/1.0.4/macos-arm64/Fokasu-1.0.4-macos-arm64.dmg">
                   <span class="platform-mark" aria-hidden="true">⌘</span>
-                  <span>macOS (Apple silicon)</span>
+                  <span>macOS (Apple Silicon)</span>
                   <small>DMG · v1.0.4</small>
                 </a>
                 <a href="https://download.fokasu.app/releases/1.0.4/linux-fedora-x64/fokasu-1.0.4-1.x86_64.rpm">

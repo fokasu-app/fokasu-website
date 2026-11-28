@@ -15,7 +15,7 @@ body { --home-section-before: var(--site-section-before, clamp(72px, 11vh, 148px
 .preview-caption { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: #9ba5a4; margin: 0 4px 14px; }
 .preview-caption i { margin-right: 8px; width: 5px; height: 5px; }
 .try-hint { color: #66c5a4; }
-.app-window { border: 1px solid #303936; border-radius: 13px; overflow: hidden; box-shadow: 0 35px 100px #0008, 0 0 70px #43d9a309; background: #080a0b; }
+.app-window { border-radius: 13px; overflow: hidden; box-shadow: 0 35px 100px #0008, 0 0 70px #43d9a309; background: #080a0b; }
 .preview-note { text-align: center; color: #707c7d; font-size: 11px; margin: 19px 0; }
 .feature-notes { max-width: 1060px; margin: 75px auto 85px; display: grid; grid-template-columns: repeat(3,1fr); gap: 48px; padding: 0 24px; }
 .feature-notes article > span { font-size: 10px; letter-spacing: .13em; color: #62b59a; }.feature-notes h2 { font-size: 19px; font-weight: 500; letter-spacing: -.03em; margin-top: 16px; }.feature-notes p { color: #899494; font-size: 13px; line-height: 1.8; }
@@ -68,7 +68,6 @@ body { --home-section-before: var(--site-section-before, clamp(72px, 11vh, 148px
  .home-more-message h2 { font-size: 1.15rem; }
  .home-more-descriptions { grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 20px; }
  .home-more-actions { grid-column: 1; margin-top: 10px; }
- .home-more-actions .download-picker-menu { left: auto; right: 0; transform: none; }
 }
 
 /* Neutral feature pills match the header Download button. */
