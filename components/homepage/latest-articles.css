@@ -1,0 +1,13 @@
+.home-articles { width: min(892px, calc(100% - 48px)); margin: 0 auto; padding-bottom: var(--home-section-after); }
+.home-articles-heading { margin-bottom: 20px; text-align: center; }
+.home-articles-more { margin-top: 12px; text-align: center; }
+.home-articles-more .home-feature-link { font-weight: 400; }
+.home-articles-heading h2 { margin: 0; font-size: clamp(1.5rem, 2.8vw, 2.3rem); font-weight: 600; letter-spacing: -.035em; }
+.home-articles-grid { display: flex; flex-direction: column; }
+.home-articles .blog-card { min-width: 0; padding: 24px 0; border-top: 1px solid #2d3236; }
+.home-articles .blog-card h3 { margin: 0 0 12px; font-size: 1.2rem; font-weight: 600; line-height: 1.4; letter-spacing: -.02em; }
+.home-articles .blog-card h3 a { color: #eef0f3; text-decoration: none; }
+.home-articles .blog-card-copy > p { margin: 0 0 18px; color: #aeb8c3; font-size: .9rem; line-height: 1.85; }
+.home-articles .blog-meta { display: flex; flex-wrap: wrap; gap: 6px 10px; color: #97a49e; font-size: .75rem; line-height: 1.7; }
+.home-articles .blog-card a:hover { color: #b5ffdf; }
+.home-articles .blog-card a:focus-visible { outline: 2px solid #79e6be; outline-offset: 4px; border-radius: 3px; }
