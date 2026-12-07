@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0b">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Fokasu</title>
+  <link rel="icon" href="/logo/fokasu_logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/index.css?v=20261129-download-menu-width-1">
+  <link rel="stylesheet" href="/components/navigation/header.css?v=20261116-progressive-nav-2">
+  <style>
+    body {
+      min-width: 0;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      color: #eef0f3;
+      background: radial-gradient(ellipse at 50% 45%, #10241d, transparent 55%), #080a0b;
+    }
+
+    .not-found {
+      flex: 1;
+      display: grid;
+      place-content: center;
+      justify-items: center;
+      padding: 48px 24px 72px;
+      text-align: center;
+    }
+
+    .not-found-code {
+      margin: 24px 0 10px;
+      color: #79e6be;
+      font-size: .85rem;
+      font-weight: 600;
+      letter-spacing: .15em;
+    }
+
+    .not-found h1 {
+      margin: 0;
+      font-size: clamp(2rem, 7vw, 3.75rem);
+      line-height: 1.15;
+      letter-spacing: -.04em;
+    }
+
+    .not-found-description {
+      margin: 16px 0 24px;
+      color: #aeb8c3;
+      line-height: 1.7;
+    }
+
+    .not-found-home {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 16px;
+      border: 1px solid #79e6be40;
+      border-radius: 7px;
+      background: #12281f;
+      color: #79e6be;
+      text-decoration: none;
+    }
+
+    .not-found-home:hover { background: #1a3529; }
+    a:focus-visible { outline: 2px solid #79e6be; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <header class="site-header alternative-header">
+    <div class="site-header-inner">
+      <a class="brand" href="/" aria-label="Fokasu home">
+        <img src="/logo/fokasu_logo.svg" width="36" height="36" alt="">
+        <span>Fokasu</span>
+      </a>
+    </div>
+  </header>
+  <main class="not-found">
+    <img src="/components/homepage/focus-guard.svg" width="96" height="112" alt="">
+    <p class="not-found-code">404</p>
+    <h1>Page not found</h1>
+    <p class="not-found-description">This page may have moved or the link may be incorrect.</p>
+    <a class="not-found-home" href="/">Back to home</a>
+  </main>
+</body>
+</html>
