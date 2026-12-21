@@ -1876,3 +1876,181 @@ main {
     transform: scale(1.14);
   }
 }
+
+.windows-download {
+  --inset: clamp(18px, 5vw, 28px);
+  width: min(510px, 100% - 24px);
+  max-width: none;
+  max-height: calc(100dvh - 28px);
+  padding: 0;
+  color: #f3f6f7;
+  background: #141719;
+  border: 1px solid #32373a;
+  border-radius: 20px;
+  box-shadow: 0 24px 90px #000a;
+  text-align: left;
+  overscroll-behavior: contain;
+}
+
+.windows-download::backdrop {
+  background: rgb(0 4 6 / 72%);
+  backdrop-filter: blur(6px);
+}
+
+.windows-download-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px var(--inset) 0;
+}
+
+.windows-download h2,
+.windows-download h3 {
+  margin: 0;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+
+.windows-download h2 {
+  font-size: clamp(1.18rem, 5vw, 1.45rem);
+  outline: none;
+}
+
+.windows-download button,
+.windows-download a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #b4bec4;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.875rem;
+}
+
+.windows-download svg:not(.windows-logo) {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.windows-download-head button {
+  width: 34px;
+  height: 34px;
+  margin-right: -7px;
+}
+
+.windows-download button:hover {
+  background: #ffffff0c;
+  color: white;
+}
+
+.windows-download section {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 16px;
+  margin: 0 var(--inset);
+  padding: 24px 0;
+}
+
+.windows-download section + section {
+  border-top: 1px solid #303538;
+}
+
+.windows-download .windows-logo {
+  width: 42px;
+  height: 42px;
+}
+
+.windows-download img.windows-logo {
+  border-radius: 11px;
+  background: #050b09;
+  box-shadow: inset 0 0 0 1px #ffffff12;
+}
+
+.windows-download h3 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  font-size: 1.08rem;
+}
+
+.windows-download h3 span {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #35d99b18;
+  color: #6be5b8;
+  font-size: 0.72rem;
+  letter-spacing: normal;
+}
+
+.windows-download p {
+  margin: 7px 0 14px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #bbc3c8;
+}
+
+.windows-download a {
+  width: min(100%, 13.5rem);
+  min-height: 42px;
+  padding: 8px 16px;
+  background: #282e32;
+  box-shadow: inset 0 0 0 1px #ffffff17;
+  color: #f5f7f8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.windows-download .windows-store {
+  background: #42dfa4;
+  color: #031a12;
+}
+
+.windows-download a:hover {
+  filter: brightness(1.12);
+}
+
+.windows-download details {
+  padding-inline-start: 1rem;
+}
+
+.windows-download summary {
+  list-style-position: outside;
+  margin-top: 12px;
+  color: #a8b3ba;
+  font-size: 0.815rem;
+  cursor: pointer;
+}
+
+.windows-download details p {
+  font-size: 0.84rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+  .windows-download section {
+    gap: 12px;
+    padding: 18px 0;
+    grid-template-columns: 32px 1fr;
+  }
+
+  .windows-download .windows-logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .windows-download a {
+    width: 100%;
+    padding-inline: 6px;
+  }
+}
