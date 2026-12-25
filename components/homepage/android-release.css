@@ -1,0 +1,30 @@
+.android-release {
+  background: #10241d;
+  border-bottom: 1px solid #64efb92b;
+  text-align: center;
+  padding: 0 12px;
+}
+.android-release a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding-block: 6px;
+  color: #def6ec;
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  text-wrap: balance;
+}
+.android-release strong, .android-release svg { color: #6ef0b9; }
+.android-release strong { font-weight: inherit; white-space: nowrap; }
+.android-release a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.android-release :focus-visible { outline: 2px solid #6ef0b9; outline-offset: -3px; }
+.android-release svg { flex: none; }
+@media (max-width: 520px) {
+  .android-release a { font-size: .8125rem; }
+  .android-release svg { display: none; }
+}
+.home-download-platforms a, #faq-platforms a { color: #6ef0b9; text-underline-offset: 3px; }

@@ -1,0 +1,43 @@
+/* Scaled examples of the Android dialogs, with sample study data. */
+.android-example {
+  padding: 5cqw;
+  background: radial-gradient(ellipse at 50% 30%, #193b31, #0e1716 72%);
+}
+.android-panel {
+  width: 100%;
+  max-width: 390px;
+  margin: auto;
+  padding: 1.3em;
+  background: #090a0c;
+  border: 1px solid #454d59;
+  border-radius: 1.2em;
+  box-shadow: 0 1em 3em #0004;
+  font-size: min(4.3cqw, 15px);
+  line-height: 1.4;
+}
+.android-panel header { font-size: 1.3em; font-weight: 650; margin-bottom: 1em; }
+.android-panel small { color: #a5b1c1; font-size: .79em; letter-spacing: .035em; }
+.android-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6em;
+  padding: .8em;
+  margin: .3em 0 .85em;
+  background: #16191f;
+  border-radius: .6em;
+  border: 1px solid #ffffff0d;
+}
+.android-panel b { color: #78e6bf; font-weight: 550; }
+.android-panel footer { display: flex; align-items: center; gap: 1.2em; justify-content: flex-end; color: #bfc9d7; }
+.android-panel footer b { padding: .55em 1em; border-radius: .55em; background: #37c798; color: #051d16; }
+.android-ring {
+  display: grid;
+  place-items: center;
+  margin: 1.3em auto;
+  width: 10em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, #090a0c 49%, transparent 50%), conic-gradient(#66d6b2 50%, #aaa2d4 50% 80%, #e8c572 80%);
+  font-weight: 600;
+}
