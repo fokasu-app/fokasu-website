@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="/components/navigation/mobile-spacing.css?v=20261116-1">
 <link rel="stylesheet" href="/components/dashboard/dashboard.css?v=20261101-reserved-previews-1">
 <link rel="stylesheet" href="/components/dashboard/preview-frame.css?v=20261128-preview-border-2">
-<link rel="stylesheet" href="/blogs/blog.css?v=20261208-1">
+<link rel="stylesheet" href="/blogs/blog.css?v=20261225-1">
 <link rel="stylesheet" href="/components/dashboard/stats.css?v=20261027-8">
 <script type="module" src="/components/dashboard/stats.js?v=20261027-18"></script>
 <script src="/navigation.js?v=download-frame-1" defer></script>
@@ -256,7 +256,16 @@
           <h2>See where your revision time went</h2>
           <p>Tag each completed task by subject and check the split at the end of the week.</p>
           <div class="blog-actions">
-            <a class="blog-button" href="/#downloads">Download Fokasu <span aria-hidden="true">→</span></a>
+            <div class="blog-downloads">
+              <a class="blog-button" href="/#downloads" aria-label="Download Fokasu for desktop">
+                <svg aria-hidden="true" width="18" height="18"><use href="/blogs/download-icons.svg#desktop"/></svg>
+                <span><span class="blog-button-detail">Download for </span>Desktop</span>
+              </a>
+              <a class="blog-button" href="/playstore/" target="_blank" rel="noopener noreferrer" aria-label="Google Play Store for Android (opens in a new tab)">
+                <svg aria-hidden="true" width="18" height="18"><use href="/blogs/download-icons.svg#play"/></svg>
+                <span>Google Play<span class="blog-button-detail"> Store</span></span>
+              </a>
+            </div>
             <a href="/blogs/revision-timetable/">Build a revision timetable</a>
           </div>
         </div>
