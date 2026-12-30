@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fokasu.app/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://fokasu.app/how-it-works/</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://fokasu.app/blogs/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://fokasu.app/blogs/how-to-get-rid-of-distractions-on-your-pc/</loc>
@@ -307,5 +307,25 @@
   <url>
     <loc>https://fokasu.app/blogs/new-year-study-plan/</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://fokasu.app/blogs/how-to-study-for-two-exams-on-the-same-day/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fokasu.app/blogs/how-to-stop-scrolling-during-study-breaks/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fokasu.app/blogs/how-to-study-after-school-when-tired/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fokasu.app/blogs/blurting-method-for-studying/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://fokasu.app/blogs/how-to-prepare-for-an-oral-exam/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
